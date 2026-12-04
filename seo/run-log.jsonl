@@ -734,3 +734,5 @@
 {"ts":"2026-12-03T06:25:16.072Z","action":"indexnow","status":"skipped","detail":"no INDEXNOW_KEY configured"}
 {"ts":"2026-12-04T07:34:22.481Z","action":"health","status":"ok","detail":"/=200, /sitemap.xml=200, /robots.txt=200"}
 {"ts":"2026-12-04T07:34:22.482Z","action":"indexnow","status":"skipped","detail":"no INDEXNOW_KEY configured"}
+{"ts":"2026-12-04T20:24:33.813Z","action":"health","status":"ok","detail":"/=200, /sitemap.xml=200, /robots.txt=200"}
+{"ts":"2026-12-04T20:24:33.815Z","action":"indexnow","status":"skipped","detail":"no INDEXNOW_KEY configured"}
