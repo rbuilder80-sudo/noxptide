@@ -1,10 +1,10 @@
 # SEO Master — Live Status
 
-_Generated 2026-12-19T11:35:30.217Z · site https://www.noxptide.co.uk · every run recorded in `seo/run-log.jsonl`_
+_Generated 2026-12-19T16:37:11.971Z · site https://www.noxptide.co.uk · every run recorded in `seo/run-log.jsonl`_
 
 ## Summary
 
-- Runs recorded: **792**
+- Runs recorded: **794**
 - Failures: **48**
 - Success rate: **94%**
 
@@ -12,14 +12,16 @@ _Generated 2026-12-19T11:35:30.217Z · site https://www.noxptide.co.uk · every 
 
 | Action | Total | OK | Fail | Skipped |
 |---|---|---|---|---|
-| health | 395 | 347 | 48 | 0 |
+| health | 396 | 348 | 48 | 0 |
 | queue-run | 2 | 0 | 0 | 2 |
-| indexnow | 395 | 0 | 0 | 395 |
+| indexnow | 396 | 0 | 0 | 396 |
 
 ## Recent runs
 
 | Time (UTC) | Action | Status | Detail |
 |---|---|---|---|
+| 2026-12-19T16:37:11.970Z | indexnow | skipped | no INDEXNOW_KEY configured |
+| 2026-12-19T16:37:11.969Z | health | ok | /=200, /sitemap.xml=200, /robots.txt=200 |
 | 2026-12-19T11:35:30.216Z | indexnow | skipped | no INDEXNOW_KEY configured |
 | 2026-12-19T11:35:30.214Z | health | ok | /=200, /sitemap.xml=200, /robots.txt=200 |
 | 2026-12-19T04:09:35.231Z | indexnow | skipped | no INDEXNOW_KEY configured |
@@ -28,8 +30,6 @@ _Generated 2026-12-19T11:35:30.217Z · site https://www.noxptide.co.uk · every 
 | 2026-12-18T21:39:33.231Z | health | ok | /=200, /sitemap.xml=200, /robots.txt=200 |
 | 2026-12-18T12:06:03.285Z | indexnow | skipped | no INDEXNOW_KEY configured |
 | 2026-12-18T12:06:03.285Z | health | ok | /=200, /sitemap.xml=200, /robots.txt=200 |
-| 2026-12-18T04:14:34.803Z | indexnow | skipped | no INDEXNOW_KEY configured |
-| 2026-12-18T04:14:34.763Z | health | ok | /=200, /sitemap.xml=200, /robots.txt=200 |
 
 ## Content queue
 
